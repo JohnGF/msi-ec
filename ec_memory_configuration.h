@@ -57,12 +57,12 @@ struct msi_ec_fan_mode_conf {
 
 struct msi_ec_cpu_conf {
 	int rt_temp_address;
-	int rt_fan_speed_address; // realtime % RPM
+	int rt_fan_speed_address; // realtime RPM
 };
 
 struct msi_ec_gpu_conf {
 	int rt_temp_address;
-	int rt_fan_speed_address; // realtime % RPM
+	int rt_fan_speed_address; // realtime RPM
 };
 
 struct msi_ec_led_conf {
