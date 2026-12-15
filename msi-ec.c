@@ -111,11 +111,11 @@ static struct msi_ec_conf CONF_G1_0 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xcc,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = 0x2b,
@@ -188,11 +188,11 @@ static struct msi_ec_conf CONF_G1_1 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xcc,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = MSI_EC_ADDR_UNSUPP,
@@ -257,11 +257,11 @@ static struct msi_ec_conf CONF_G1_2 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xcc,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = 0x2b,
@@ -333,11 +333,11 @@ static struct msi_ec_conf CONF_G1_3 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xcc,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = MSI_EC_ADDR_UNSUPP,
@@ -402,11 +402,11 @@ static struct msi_ec_conf CONF_G1_4 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xcc,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = MSI_EC_ADDR_UNSUPP,
@@ -473,7 +473,7 @@ static struct msi_ec_conf CONF_G1_5 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xcc,
 	},
 	.gpu = {
 		.rt_temp_address      = MSI_EC_ADDR_UNSUPP,
@@ -545,7 +545,7 @@ static struct msi_ec_conf CONF_G1_6 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xcc,
 	},
 	.gpu = {
 		.rt_temp_address      = MSI_EC_ADDR_UNSUPP,
@@ -621,11 +621,11 @@ static struct msi_ec_conf CONF_G1_7 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xcc,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = MSI_EC_ADDR_UNSUPP,
@@ -688,11 +688,11 @@ static struct msi_ec_conf CONF_G1_8 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xcc,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = MSI_EC_ADDR_UNSUPP,
@@ -759,11 +759,11 @@ static struct msi_ec_conf CONF_G1_9 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xcc,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = MSI_EC_ADDR_UNSUPP,
@@ -827,11 +827,11 @@ static struct msi_ec_conf CONF_G1_10 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xcc,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = MSI_EC_ADDR_UNSUPP,
@@ -895,11 +895,11 @@ static struct msi_ec_conf CONF_G1_11 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xcc,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = 0x2b,
@@ -962,11 +962,11 @@ static struct msi_ec_conf CONF_G1_13 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xcc,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = 0x2b,
@@ -1039,7 +1039,7 @@ static struct msi_ec_conf CONF_G2_0 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xc8,
 	},
 	.gpu = {
 		.rt_temp_address      = MSI_EC_ADDR_UNSUPP,
@@ -1135,11 +1135,11 @@ static struct msi_ec_conf CONF_G2_1 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xc8,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = 0x2c,
@@ -1212,11 +1212,11 @@ static struct msi_ec_conf CONF_G2_2 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xc8,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = MSI_EC_ADDR_UNSUPP,
@@ -1297,7 +1297,7 @@ static struct msi_ec_conf CONF_G2_3 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xc8,
 	},
 	.gpu = {
 		.rt_temp_address      = MSI_EC_ADDR_UNSUPP,
@@ -1366,11 +1366,11 @@ static struct msi_ec_conf CONF_G2_4 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xc8,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = 0x2c,
@@ -1435,11 +1435,11 @@ static struct msi_ec_conf CONF_G2_5 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xc8,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = 0x2c,
@@ -1508,11 +1508,11 @@ static struct msi_ec_conf CONF_G2_6 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xc8,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = MSI_EC_ADDR_UNSUPP,
@@ -1615,11 +1615,11 @@ static struct msi_ec_conf CONF_G2_10 __initdata = {
 	},
 	.cpu = {
 		.rt_temp_address      = 0x68,
-		.rt_fan_speed_address = 0x71,
+		.rt_fan_speed_address = 0xc8,
 	},
 	.gpu = {
 		.rt_temp_address      = 0x80,
-		.rt_fan_speed_address = 0x89,
+		.rt_fan_speed_address = 0xca,
 	},
 	.leds = {
 		.micmute_led_address = 0x2c,
@@ -2393,14 +2393,17 @@ static ssize_t cpu_realtime_fan_speed_show(struct device *device,
 					   struct device_attribute *attr,
 					   char *buf)
 {
-	u8 rdata;
+	u8 rdata[2];
 	int result;
 
-	result = ec_read(conf.cpu.rt_fan_speed_address, &rdata);
+	result = ec_read_seq(conf.cpu.rt_fan_speed_address, rdata, 2);
 	if (result < 0)
 		return result;
 
-	return sysfs_emit(buf, "%i\n", rdata);
+	int value = (rdata[0] << 8) | rdata[1];
+	int rpm = value != 0 ? 480000 / value : 0;
+
+	return sysfs_emit(buf, "%i\n", rpm);
 }
 
 static struct device_attribute dev_attr_cpu_realtime_temperature = {
@@ -2447,14 +2450,17 @@ static ssize_t gpu_realtime_fan_speed_show(struct device *device,
 					   struct device_attribute *attr,
 					   char *buf)
 {
-	u8 rdata;
+	u8 rdata[2];
 	int result;
 
-	result = ec_read(conf.gpu.rt_fan_speed_address, &rdata);
+	result = ec_read_seq(conf.gpu.rt_fan_speed_address, rdata, 2);
 	if (result < 0)
 		return result;
 
-	return sysfs_emit(buf, "%i\n", rdata);
+	int value = (rdata[0] << 8) | rdata[1];
+	int rpm = value != 0 ? 480000 / value : 0;
+
+	return sysfs_emit(buf, "%i\n", rpm);
 }
 
 static struct device_attribute dev_attr_gpu_realtime_temperature = {
@@ -2939,7 +2945,7 @@ MODULE_AUTHOR("Jose Angel Pastrana <japp0005@red.ujaen.es>");
 MODULE_AUTHOR("Aakash Singh <mail@singhaakash.dev>");
 MODULE_AUTHOR("Nikita Kravets <teackot@gmail.com>");
 MODULE_DESCRIPTION("MSI Embedded Controller");
-MODULE_VERSION("0.18");
+MODULE_VERSION("0.19");
 
 module_init(msi_ec_init);
 module_exit(msi_ec_exit);
